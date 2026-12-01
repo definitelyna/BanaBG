@@ -1,0 +1,31 @@
+{
+  "name": "Dixit",
+  "aliases": [],
+  "types": [
+    "party",
+    "clues",
+    "family"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 30,
+    "max": 30
+  },
+  "players": {
+    "min": 3,
+    "max": 8
+  },
+  "bestPlayers": [
+    6
+  ],
+  "image": "/games/dixit.jpg",
+  "video": {
+    "youtubeId": "Qi4MoW6NuaQ",
+    "channel": "Triple S Games",
+    "length": "2:26"
+  },
+  "description": {
+    "en": "Dixit is a dreamlike world of surreal, storybook illustrations. Each round, one storyteller describes a card with a word, a line or a tune, and everyone else offers a card that could also match. Then you all guess which picture inspired the story. The art is in being mysterious enough to puzzle some players, but not all of them.",
+    "vi": "Dixit là một thế giới mộng mơ với những bức tranh siêu thực như trong truyện cổ tích. Mỗi vòng, một người kể chuyện mô tả lá bài của mình bằng một từ, một câu hay một giai điệu, còn những người khác chọn lá bài cũng có thể phù hợp. Sau đó mọi người cùng đoán bức tranh nào đã khơi nguồn câu chuyện. Cái khéo là đủ bí ẩn để vài người đoán sai, nhưng không phải tất cả."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Ticket to Ride",
+  "aliases": [
+    "Chuyến tàu"
+  ],
+  "types": [
+    "strategy",
+    "family"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 30,
+    "max": 60
+  },
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "bestPlayers": [
+    4
+  ],
+  "image": "/games/ticket-to-ride.jpg",
+  "video": {
+    "youtubeId": "yPGLlaGrShY",
+    "channel": "Triple S Games",
+    "length": "3:38"
+  },
+  "description": {
+    "en": "It is the golden age of rail, and you are racing to connect cities across North America. Collect train cards, claim routes and complete the secret destination tickets in your hand. The longer the journey, the bigger the reward, as long as nobody blocks your line first. Finish the game with the most impressive railway network.",
+    "vi": "Đây là thời hoàng kim của đường sắt, và bạn đang chạy đua nối liền các thành phố khắp Bắc Mỹ. Hãy thu thập thẻ toa tàu, chiếm các tuyến đường và hoàn thành những tấm vé hành trình bí mật trên tay. Hành trình càng dài thì phần thưởng càng lớn, miễn là chưa ai chặn mất tuyến của bạn. Hãy kết thúc ván chơi với mạng lưới đường sắt ấn tượng nhất."
+  }
+}

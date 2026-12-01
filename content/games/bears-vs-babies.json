@@ -1,0 +1,34 @@
+{
+  "name": "Bears vs Babies",
+  "aliases": [
+    "Bear vs Baby",
+    "Gấu đấu em bé"
+  ],
+  "types": [
+    "cards",
+    "party",
+    "family"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 20,
+    "max": 25
+  },
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "bestPlayers": [
+    4
+  ],
+  "image": "/games/bears-vs-babies.jpg",
+  "video": {
+    "youtubeId": "CIPhxbNtilw",
+    "channel": "Exploding Kittens",
+    "length": "7:20"
+  },
+  "description": {
+    "en": "The world is being overrun by terrible, armed babies, and only bizarre monsters can stop them. You stitch those monsters together from mismatched parts: a bear head here, a shark torso there, maybe some tools for hands. When the time is right, send your creations to eat the baby army. Attack too early, and the babies will win.",
+    "vi": "Thế giới đang bị những em bé đáng sợ và có vũ trang xâm chiếm, chỉ những quái vật kỳ dị mới ngăn được chúng. Bạn ghép quái vật từ đủ thứ bộ phận cọc cạch: đầu gấu, thân cá mập, có khi thêm vài dụng cụ làm tay. Khi thời cơ đến, hãy tung chúng ra để ăn thịt đạo quân em bé. Tấn công quá sớm thì phe em bé sẽ thắng."
+  }
+}

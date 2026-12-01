@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #fffcf7;
+  --color-bark: #59441e;
+  --color-bark-soft: #7a6540;
+  --color-banana: #e9bf67;
+  --color-pulp: #f8ebcb;
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-display: var(--font-heading), system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-bark);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-bark);
+  outline-offset: 3px;
+}
+
+@layer components {
+  /* Uneven corners echo the hand-drawn outline of the logo. */
+  .inked,
+  .field,
+  .btn {
+    border: 2px solid var(--color-bark);
+    border-radius: 18px 14px 20px 13px / 14px 20px 13px 18px;
+  }
+  .field {
+    @apply h-12 w-full bg-white px-3 text-base text-bark;
+  }
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 bg-banana px-5 py-2 font-semibold text-bark transition-colors hover:bg-pulp;
+  }
+}

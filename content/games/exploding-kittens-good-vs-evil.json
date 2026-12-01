@@ -1,0 +1,34 @@
+{
+  "name": "Exploding Kittens: Good vs. Evil",
+  "aliases": [
+    "Mèo nổ",
+    "Thiện và Ác"
+  ],
+  "types": [
+    "cards",
+    "family",
+    "pressYourLuck"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 10,
+    "max": 15
+  },
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "bestPlayers": [
+    4
+  ],
+  "image": "/games/exploding-kittens-good-vs-evil.jpg",
+  "video": {
+    "youtubeId": "29dJI1QjgSQ",
+    "channel": "Exploding Kittens",
+    "length": "6:08"
+  },
+  "description": {
+    "en": "The exploding cats are back, and this time heaven and hell have picked sides. Godcat and Devilcat are hidden among the cards, each bringing outrageous powers to whoever finds them. Bring the two together and you set off Armageddon, a showdown that shakes up the whole table. You still have the same old goal: do not be the one who explodes.",
+    "vi": "Bầy mèo nổ đã trở lại, và lần này cả thiên đường lẫn địa ngục đều nhập cuộc. Mèo Thần và Mèo Quỷ ẩn mình trong bộ bài, mang đến quyền năng khủng khiếp cho ai tìm được chúng. Khi hai con mèo này gặp nhau, trận Armageddon sẽ nổ ra và làm đảo lộn cả bàn chơi. Mục tiêu thì vẫn như cũ: đừng là người phát nổ."
+  }
+}

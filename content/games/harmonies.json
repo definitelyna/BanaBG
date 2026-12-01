@@ -1,0 +1,31 @@
+{
+  "name": "Harmonies",
+  "aliases": [],
+  "types": [
+    "strategy",
+    "family"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 30,
+    "max": 45
+  },
+  "players": {
+    "min": 1,
+    "max": 4
+  },
+  "bestPlayers": [
+    2,
+    3
+  ],
+  "image": "/games/harmonies.jpg",
+  "video": {
+    "youtubeId": "9KnVmcKEg7I",
+    "channel": "kovray",
+    "length": "5:47"
+  },
+  "description": {
+    "en": "You are shaping a small world of rivers, mountains, forests and fields, one wooden token at a time. As landscapes take form, animals arrive looking for the exact habitat they need. Stack and arrange your terrain so that nature and wildlife fit together. The most harmonious landscape wins.",
+    "vi": "Bạn tạo nên một thế giới nhỏ gồm sông, núi, rừng và đồng cỏ từ từng quân gỗ. Khi cảnh quan dần hình thành, các loài vật tìm đến môi trường sống đúng với nhu cầu của chúng. Hãy xếp chồng và sắp đặt địa hình sao cho thiên nhiên và muông thú hòa hợp với nhau. Cảnh quan hài hòa nhất sẽ chiến thắng."
+  }
+}

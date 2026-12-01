@@ -1,0 +1,34 @@
+{
+  "name": "Flip 7: With a Vengeance",
+  "aliases": [
+    "Flip 7 Vengeance"
+  ],
+  "types": [
+    "pressYourLuck",
+    "cards",
+    "party"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 20,
+    "max": 20
+  },
+  "players": {
+    "min": 3,
+    "max": null
+  },
+  "bestPlayers": [
+    5,
+    6
+  ],
+  "image": "/games/flip-7-with-a-vengeance.jpg",
+  "video": {
+    "youtubeId": "QocNMkHTN0I",
+    "channel": "Triple S Games",
+    "length": "2:18"
+  },
+  "description": {
+    "en": "The push-your-luck hit returns in a much meaner mood. Now you can swap, steal and discard cards, or use nasty modifiers to wreck another player's score. Even those who have stopped drawing are not safe. Flip seven different numbers for a bonus, or use it to drag a rival down.",
+    "vi": "Trò chơi thử vận may đình đám trở lại với phiên bản hiểm hóc hơn nhiều. Giờ đây bạn có thể đổi, cướp, bỏ bài hoặc dùng các lá trừ điểm để phá người khác. Ngay cả người đã dừng rút cũng không được yên. Hãy lật bảy số khác nhau để nhận điểm thưởng, hoặc dùng nó để kéo đối thủ xuống."
+  }
+}

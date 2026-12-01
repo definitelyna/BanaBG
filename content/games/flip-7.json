@@ -1,0 +1,32 @@
+{
+  "name": "Flip 7",
+  "aliases": [],
+  "types": [
+    "pressYourLuck",
+    "cards",
+    "party"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 20,
+    "max": 20
+  },
+  "players": {
+    "min": 3,
+    "max": null
+  },
+  "bestPlayers": [
+    5,
+    6
+  ],
+  "image": "/games/flip-7.jpg",
+  "video": {
+    "youtubeId": "DR0ANDtozxs",
+    "channel": "Triple S Games",
+    "length": "4:29"
+  },
+  "description": {
+    "en": "Flip 7 has the thrill of a casino table without the chips. Keep flipping number cards for more points, but draw a number you already have and your round is over. Special cards can freeze you, save you or force you to keep going. Stop while you are ahead, or chase seven different numbers for the big bonus.",
+    "vi": "Flip 7 mang cảm giác hồi hộp của bàn casino mà không cần phỉnh. Cứ lật bài số để thêm điểm, nhưng nếu trùng số đã có thì vòng của bạn kết thúc. Các lá đặc biệt có thể đóng băng, cứu bạn hoặc ép bạn lật tiếp. Hãy dừng khi đang dẫn trước, hoặc liều lấy bảy số khác nhau để ăn điểm thưởng lớn."
+  }
+}

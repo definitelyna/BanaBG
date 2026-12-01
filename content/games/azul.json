@@ -1,0 +1,30 @@
+{
+  "name": "Azul",
+  "aliases": [],
+  "types": [
+    "strategy",
+    "family"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 30,
+    "max": 45
+  },
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "bestPlayers": [
+    2
+  ],
+  "image": "/games/azul.jpg",
+  "video": {
+    "youtubeId": "dXuucWGrFMQ",
+    "channel": "Teach The Table",
+    "length": "4:02"
+  },
+  "description": {
+    "en": "King Manuel I of Portugal, dazzled by the tiles of the Alhambra, wants his own palace decorated just as beautifully. You are a tile artist chosen for the job. Draft coloured tiles from the workshops and set them into patterns on your wall. Plan carefully, because wasted tiles will cost you.",
+    "vi": "Vua Manuel I của Bồ Đào Nha, say mê những viên gạch ở cung điện Alhambra, muốn cung điện của mình cũng được trang trí lộng lẫy như vậy. Bạn là nghệ nhân gạch men được chọn cho công việc này. Hãy lấy gạch màu từ các xưởng và ghép thành hoa văn trên bức tường của mình. Nhớ tính toán kỹ, vì gạch bỏ phí sẽ khiến bạn mất điểm."
+  }
+}

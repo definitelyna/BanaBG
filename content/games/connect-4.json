@@ -1,0 +1,34 @@
+{
+  "name": "Connect 4",
+  "aliases": [
+    "Cờ thả",
+    "Connect Four"
+  ],
+  "types": [
+    "classic",
+    "twoPlayer",
+    "family"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 5,
+    "max": 10
+  },
+  "players": {
+    "min": 2,
+    "max": 2
+  },
+  "bestPlayers": [
+    2
+  ],
+  "image": "/games/connect-4.jpg",
+  "video": {
+    "youtubeId": "7q3eEXEGsCE",
+    "channel": "MGGAMES",
+    "length": "2:36"
+  },
+  "description": {
+    "en": "This is a face-to-face duel of red against yellow, fought on an upright grid. Drop one disc at a time and watch gravity decide where it lands. Line up four in a row in any direction while blocking your opponent's plans. It is quick to learn, and a rematch is never far away.",
+    "vi": "Đây là màn đấu tay đôi giữa đỏ và vàng trên một bảng lưới dựng đứng. Mỗi lượt, bạn thả một quân và để trọng lực quyết định vị trí của nó. Hãy xếp bốn quân thẳng hàng theo bất kỳ hướng nào, đồng thời chặn kế hoạch của đối thủ. Luật học rất nhanh, và thua thì gỡ lại ngay."
+  }
+}

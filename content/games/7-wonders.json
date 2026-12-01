@@ -1,0 +1,33 @@
+{
+  "name": "7 Wonders",
+  "aliases": [
+    "7 kỳ quan"
+  ],
+  "types": [
+    "strategy",
+    "cards"
+  ],
+  "difficulty": "hard",
+  "playtime": {
+    "min": 30,
+    "max": 45
+  },
+  "players": {
+    "min": 3,
+    "max": 7
+  },
+  "bestPlayers": [
+    4,
+    5
+  ],
+  "image": "/games/7-wonders.jpg",
+  "video": {
+    "youtubeId": "6RgjEpxOe3s",
+    "channel": "The Rules Girl",
+    "length": "3:56"
+  },
+  "description": {
+    "en": "You lead one of the great cities of the ancient world, home to a legendary wonder. Over three ages, you gather resources, trade with neighbours, raise armies and advance in science. Everyone chooses cards at the same moment and passes the rest along. When the third age ends, the greatest civilisation is remembered forever.",
+    "vi": "Bạn lãnh đạo một trong những thành phố vĩ đại của thế giới cổ đại, nơi có một kỳ quan huyền thoại. Qua ba thời đại, bạn thu thập tài nguyên, giao thương với láng giềng, xây dựng quân đội và phát triển khoa học. Mọi người cùng chọn bài một lúc rồi chuyền phần còn lại cho người bên cạnh. Khi thời đại thứ ba khép lại, nền văn minh vĩ đại nhất sẽ lưu danh muôn đời."
+  }
+}

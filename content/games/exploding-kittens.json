@@ -1,0 +1,34 @@
+{
+  "name": "Exploding Kittens",
+  "aliases": [
+    "Mèo nổ"
+  ],
+  "types": [
+    "cards",
+    "family",
+    "pressYourLuck"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 10,
+    "max": 15
+  },
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "bestPlayers": [
+    4
+  ],
+  "image": "/games/exploding-kittens.jpg",
+  "video": {
+    "youtubeId": "rcVpTb-iPoQ",
+    "channel": "Exploding Kittens",
+    "length": "4:05"
+  },
+  "description": {
+    "en": "Somewhere in the deck, a few adorable kittens are about to set off something explosive. Every turn ends with a nervous draw, and drawing an Exploding Kitten knocks you out unless you can defuse it with laser pointers, belly rubs or catnip sandwiches. Until then, peek at the deck, skip your turn or make someone else draw for you. It is feline Russian roulette with ridiculous art.",
+    "vi": "Đâu đó trong chồng bài, vài chú mèo dễ thương đang sắp gây nổ. Lượt nào cũng kết thúc bằng một lần rút bài hồi hộp, và nếu rút trúng Mèo Nổ, bạn bị loại trừ khi kịp gỡ bom bằng đèn laser, màn gãi bụng hay bánh mì bạc hà mèo. Trong lúc đó, hãy xem trộm bài, bỏ lượt hoặc bắt người khác rút thay. Một trò cò quay kiểu mèo với hình vẽ cực kỳ hài hước."
+  },
+  "rulesUrl": "https://www.explodingkittens.com/pages/rules-kittens"
+}

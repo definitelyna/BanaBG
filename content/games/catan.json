@@ -1,0 +1,43 @@
+{
+  "name": "Catan",
+  "aliases": [
+    "Settlers of Catan"
+  ],
+  "types": [
+    "strategy",
+    "family"
+  ],
+  "difficulty": "hard",
+  "playtime": {
+    "min": 60,
+    "max": 120
+  },
+  "players": {
+    "min": 3,
+    "max": 6
+  },
+  "bestPlayers": [
+    4
+  ],
+  "image": "/games/catan.jpg",
+  "video": {
+    "youtubeId": "4fUa_ZJ7beM",
+    "channel": "The Rules Girl",
+    "length": "3:51"
+  },
+  "description": {
+    "en": "You are settlers arriving on an untouched island rich in wood, brick, wool, grain and ore. Build roads, villages and cities to claim the best land before your neighbours do. No one has everything they need, so you will have to trade, bargain and keep an eye on the robber. The first to turn a small outpost into a thriving civilisation wins.",
+    "vi": "Các bạn là những người khai hoang đặt chân lên một hòn đảo hoang sơ giàu gỗ, gạch, len, lúa và quặng. Hãy xây đường, làng và thành phố để giành vùng đất tốt nhất trước hàng xóm. Không ai có đủ mọi thứ, nên bạn phải trao đổi, mặc cả và dè chừng tên cướp. Người đầu tiên biến tiền đồn nhỏ thành một nền văn minh thịnh vượng sẽ thắng."
+  },
+  "rulesUrl": "https://www.catan.com/understand-catan/game-rules",
+  "expansions": [
+    {
+      "name": "Catan: 5–6 Player Expansion",
+      "image": "/games/catan-5-6.jpg",
+      "note": {
+        "en": "The base game plays 3–4. Add this expansion for 5–6 players.",
+        "vi": "Bản gốc dành cho 3–4 người. Thêm bản mở rộng này để chơi 5–6 người."
+      }
+    }
+  ]
+}

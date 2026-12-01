@@ -1,0 +1,37 @@
+{
+  "name": "Poker (Texas Hold'em)",
+  "aliases": [
+    "Xì tố",
+    "Texas Holdem"
+  ],
+  "types": [
+    "bluffing",
+    "cards",
+    "classic"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 60,
+    "max": 180
+  },
+  "players": {
+    "min": 2,
+    "max": 10
+  },
+  "bestPlayers": [
+    6,
+    7,
+    8
+  ],
+  "image": "/games/poker.jpg",
+  "video": {
+    "youtubeId": "pSRGErzzIo4",
+    "channel": "PokerStars",
+    "length": "6:56"
+  },
+  "description": {
+    "en": "Poker is the classic card table showdown of nerve, odds and reading people. You hold two secret cards and share five more with the whole table, revealed a few at a time. With each reveal, you decide whether to bet, call or walk away. The best hand can win, but so can the best bluff.",
+    "vi": "Poker là cuộc đấu kinh điển trên bàn bài, nơi bản lĩnh, xác suất và khả năng đọc vị lên tiếng. Bạn giữ hai lá bài kín và dùng chung năm lá bài được lật dần với cả bàn. Sau mỗi lần lật, bạn quyết định cược, theo hay bỏ bài. Bài mạnh nhất có thể thắng, nhưng cú hù dọa hay nhất cũng vậy."
+  },
+  "rulesUrl": "https://www.pokernews.com/poker-rules/texas-holdem.htm"
+}

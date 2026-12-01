@@ -1,0 +1,33 @@
+{
+  "name": "Battleship",
+  "aliases": [
+    "Bắn tàu"
+  ],
+  "types": [
+    "classic",
+    "twoPlayer",
+    "deduction"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 20,
+    "max": 30
+  },
+  "players": {
+    "min": 2,
+    "max": 2
+  },
+  "bestPlayers": [
+    2
+  ],
+  "image": "/games/battleship.jpg",
+  "video": {
+    "youtubeId": "4gHJlYLomrs",
+    "channel": "Gather Together Games",
+    "length": "3:37"
+  },
+  "description": {
+    "en": "Two admirals face off across a sea neither can fully see. Each hides a fleet on a secret grid and calls out coordinates to fire on the enemy. Every hit or miss is a clue to where the next shot should go. Sink the whole enemy fleet before yours goes under.",
+    "vi": "Hai đô đốc đối đầu trên vùng biển mà không ai nhìn thấy trọn vẹn. Mỗi người giấu hạm đội trên bảng bí mật và gọi tọa độ để khai hỏa về phía đối phương. Mỗi phát trúng hay trượt đều là manh mối cho lần bắn tiếp theo. Hãy đánh chìm toàn bộ hạm đội địch trước khi hạm đội của bạn chìm nghỉm."
+  }
+}

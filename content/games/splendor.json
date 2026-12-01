@@ -1,0 +1,30 @@
+{
+  "name": "Splendor",
+  "aliases": [],
+  "types": [
+    "strategy",
+    "family"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 30,
+    "max": 30
+  },
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "bestPlayers": [
+    3
+  ],
+  "image": "/games/splendor.jpg",
+  "video": {
+    "youtubeId": "2A0CQ0xsrv0",
+    "channel": "The Rules Girl",
+    "length": "2:59"
+  },
+  "description": {
+    "en": "You are a Renaissance gem merchant with a few raw stones and big ambitions. Use your gems to acquire mines, transport and artisans, each making your next purchase easier. As your trade grows, nobles may take notice and pay you a visit. Build the most prestigious jewellery business before your rivals.",
+    "vi": "Bạn là một thương nhân đá quý thời Phục Hưng với vài viên đá thô và tham vọng lớn. Dùng đá quý để có được mỏ, phương tiện vận chuyển và nghệ nhân, mỗi thứ giúp lần mua sau dễ dàng hơn. Khi việc buôn bán phát đạt, giới quý tộc có thể để mắt và ghé thăm bạn. Hãy gây dựng cơ nghiệp trang sức danh giá nhất trước các đối thủ."
+  }
+}

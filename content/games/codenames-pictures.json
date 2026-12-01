@@ -1,0 +1,33 @@
+{
+  "name": "Codenames: Pictures",
+  "aliases": [
+    "Mật danh"
+  ],
+  "types": [
+    "clues",
+    "party",
+    "family"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 15,
+    "max": 20
+  },
+  "players": {
+    "min": 2,
+    "max": 8
+  },
+  "bestPlayers": [
+    6
+  ],
+  "image": "/games/codenames-pictures.jpg",
+  "video": {
+    "youtubeId": "gc-0Y-kopAU",
+    "channel": "Czech Games Edition",
+    "length": "4:08"
+  },
+  "description": {
+    "en": "Two rival spymasters know which of the strange pictures on the table hide their secret agents. They guide their field operatives with clues of just one word and one number. A single clue might link a snail, a castle and a cup of tea, if your team thinks the way you do. Contact all your agents first, and never touch the assassin.",
+    "vi": "Hai trùm gián điệp đối địch biết bức tranh kỳ lạ nào trên bàn che giấu điệp viên của mình. Họ dẫn dắt đồng đội bằng những gợi ý chỉ gồm một từ và một con số. Một gợi ý có thể nối con ốc sên, tòa lâu đài và tách trà, miễn là đồng đội nghĩ giống bạn. Hãy liên lạc với toàn bộ điệp viên trước đối thủ, và tuyệt đối đừng chạm vào sát thủ."
+  }
+}

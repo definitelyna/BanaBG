@@ -1,0 +1,34 @@
+{
+  "name": "BANG!",
+  "aliases": [
+    "Cao bồi miền Tây"
+  ],
+  "types": [
+    "hiddenRoles",
+    "cards",
+    "bluffing"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 20,
+    "max": 40
+  },
+  "players": {
+    "min": 4,
+    "max": 7
+  },
+  "bestPlayers": [
+    6,
+    7
+  ],
+  "image": "/games/bang.jpg",
+  "video": {
+    "youtubeId": "dcanu6cwfxc",
+    "channel": "Triple S Games",
+    "length": "6:16"
+  },
+  "description": {
+    "en": "Welcome to a dusty Wild West town where everyone is armed and almost nobody is who they seem. Only the Sheriff is known; Deputies, Outlaws and a Renegade keep their roles hidden. Outlaws want the Sheriff gone, Deputies protect the badge, and the Renegade plots to be the last one standing. Take cover, choose your target and hope you read the room right.",
+    "vi": "Chào mừng đến thị trấn Viễn Tây bụi bặm, nơi ai cũng có súng và hầu như không ai lộ mặt thật. Chỉ Cảnh sát trưởng lộ diện, còn Phó cảnh sát, Cướp và Kẻ phản bội đều giấu vai. Cướp muốn hạ Cảnh sát trưởng, Phó cảnh sát ra sức bảo vệ, còn Kẻ phản bội âm mưu trở thành người sống sót cuối cùng. Hãy tìm chỗ nấp, chọn mục tiêu và hy vọng bạn đoán đúng lòng người."
+  }
+}

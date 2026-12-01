@@ -1,0 +1,30 @@
+{
+  "name": "Coup",
+  "aliases": [],
+  "types": [
+    "bluffing",
+    "cards"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 10,
+    "max": 15
+  },
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "bestPlayers": [
+    5
+  ],
+  "image": "/games/coup.jpg",
+  "video": {
+    "youtubeId": "xUNWl5fWfEY",
+    "channel": "Games Explained",
+    "length": "3:52"
+  },
+  "description": {
+    "en": "In a corrupt future city-state, a handful of powerful families scheme for control of the court. You secretly hold influence over two characters, such as the Duke, the Assassin or the Contessa. Claim any power you like, whether or not you really have it, and dare the others to call your bluff. The last family with any influence left rules the city.",
+    "vi": "Trong một thành bang tương lai đầy tham nhũng, vài gia tộc quyền lực âm mưu thâu tóm triều đình. Bạn bí mật nắm trong tay hai nhân vật, chẳng hạn Công tước, Sát thủ hay Nữ bá tước. Bạn có thể tuyên bố dùng bất kỳ quyền năng nào, dù thật hay giả, và thách người khác lật tẩy mình. Gia tộc cuối cùng còn ảnh hưởng sẽ cai trị thành phố."
+  }
+}
