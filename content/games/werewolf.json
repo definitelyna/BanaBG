@@ -1,0 +1,40 @@
+{
+  "name": "Werewolf (Ma Sói)",
+  "aliases": [
+    "Werewolves",
+    "Werewolves of Miller's Hollow",
+    "Ma Soi",
+    "Mafia"
+  ],
+  "types": [
+    "party",
+    "hiddenRoles",
+    "bluffing",
+    "deduction"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 30,
+    "max": 60
+  },
+  "players": {
+    "min": 6,
+    "max": null
+  },
+  "bestPlayers": [
+    10,
+    11,
+    12
+  ],
+  "openTable": true,
+  "image": "/games/werewolf.jpg",
+  "video": {
+    "youtubeId": "DgQflWjx7TA",
+    "channel": "Play-In Games",
+    "length": "6:37"
+  },
+  "description": {
+    "en": "A quiet village has a terrible secret: some of its people are werewolves in disguise. Every night the wolves wake and choose a victim, and every morning the survivors argue over who to blame. Villagers such as the Seer use their secret powers to find the truth, while the wolves lie with a straight face. Will the village root out every wolf before the wolves take over?",
+    "vi": "Một ngôi làng yên bình ẩn chứa bí mật khủng khiếp: trong dân làng có ma sói trà trộn. Mỗi đêm, bầy sói thức dậy chọn nạn nhân, và mỗi sáng, những người sống sót tranh cãi xem ai là kẻ đáng ngờ. Các vai như Tiên tri dùng năng lực bí mật để tìm ra sự thật, còn ma sói thì nói dối không chớp mắt. Liệu dân làng có tìm ra hết ma sói trước khi bị chúng thâu tóm?"
+  }
+}

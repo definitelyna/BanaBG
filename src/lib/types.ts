@@ -31,5 +31,6 @@ export type GameSummary = {
   playtime: { min: number; max: number };
   players: { min: number; max: number | null };
   bestPlayers: number[];
+  openTable: boolean;
   image: string;
 };

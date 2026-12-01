@@ -1,0 +1,30 @@
+{
+  "name": "Gizmos",
+  "aliases": [],
+  "types": [
+    "strategy",
+    "family"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 40,
+    "max": 50
+  },
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "bestPlayers": [
+    3
+  ],
+  "image": "/games/gizmos.jpg",
+  "video": {
+    "youtubeId": "mzQxHNSoIU0",
+    "channel": "All You Can Board",
+    "length": "9:30"
+  },
+  "description": {
+    "en": "You are a young inventor at the Great Science Fair, out to build the most impressive machine in the hall. Draw colourful energy marbles from the dispenser and use them to construct new gizmos. Each gizmo adds to your contraption, so one small action can soon set off a whole chain reaction. When the fair ends, the inventor with the best machine is crowned champion.",
+    "vi": "Bạn là một nhà phát minh trẻ tại Hội chợ Khoa học, quyết tâm chế tạo cỗ máy ấn tượng nhất. Hãy lấy những viên bi năng lượng đầy màu sắc từ máy phân phối và dùng chúng để lắp ráp các thiết bị mới. Mỗi thiết bị làm cỗ máy của bạn mạnh hơn, nên chỉ một hành động nhỏ cũng có thể tạo ra cả chuỗi phản ứng dây chuyền. Khi hội chợ khép lại, người sở hữu cỗ máy xuất sắc nhất sẽ trở thành nhà vô địch."
+  }
+}

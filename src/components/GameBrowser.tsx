@@ -163,6 +163,9 @@ function Card({ game: g, lang, t, players, eager }: { game: GameSummary; lang: L
         </span>
         <span className="flex grow flex-col gap-1 border-t-2 border-bark p-3">
           <span className="font-display text-lg leading-tight font-bold sm:text-xl">{g.name}</span>
+          {g.openTable && (
+            <span className="self-start rounded-full bg-bark px-2.5 py-0.5 text-xs font-semibold text-cream">{t.walkIns}</span>
+          )}
           <span className="text-sm text-bark-soft">
             {t.playerCount(range(g.players.min, g.players.max))}
             <span className="block">{t.best} {bestLabel(g.bestPlayers)}</span>

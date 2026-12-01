@@ -71,6 +71,13 @@ export default async function GamePage({ params }: Props) {
           <h1 className="font-display text-4xl font-bold text-balance sm:text-5xl">{game.name}</h1>
           <p className="mt-2 text-bark-soft">{game.types.map((x) => t.types[x]).join(", ")}</p>
 
+          {game.openTable && (
+            <div className="inked mt-5 bg-banana px-4 py-3">
+              <p className="font-display text-xl font-bold">{t.walkIns}</p>
+              <p className="mt-0.5">{t.walkInsNote}</p>
+            </div>
+          )}
+
           <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-5 border-y-2 border-bark/15 py-5">
             <Fact label={t.difficulty}>
               <span className="flex items-center gap-2">

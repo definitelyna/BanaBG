@@ -28,6 +28,8 @@ const gameSchema = z
       max: z.int().positive().nullable(),
     }),
     bestPlayers: z.array(z.int().positive()).min(1),
+    /** Publicly hosted by a Game Master, open to walk-ins. */
+    openTable: z.boolean().default(false),
     image,
     video: z.object({
       youtubeId: z.string().regex(/^[\w-]{11}$/),
@@ -82,5 +84,6 @@ export const toSummary = (g: Game): GameSummary => ({
   playtime: g.playtime,
   players: g.players,
   bestPlayers: g.bestPlayers,
+  openTable: g.openTable,
   image: g.image,
 });
