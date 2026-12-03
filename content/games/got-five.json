@@ -1,0 +1,35 @@
+{
+  "name": "Got Five!",
+  "aliases": [
+    "Got Five",
+    "Got 5"
+  ],
+  "types": [
+    "deduction",
+    "family"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 15,
+    "max": 20
+  },
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "bestPlayers": [
+    3,
+    4
+  ],
+  "image": "/games/got-five.jpg",
+  "video": {
+    "youtubeId": "xYyH2Ck4tcc",
+    "channel": "Watch It Played",
+    "length": "9:30"
+  },
+  "description": {
+    "en": "Five numbered tiles stand on a rack in front of you, facing everyone except you. Your friends can read your numbers at a glance, but you have to work them out. Ask questions, reveal tiles and track the clues until you can name all five in order. Call it right and you win on the spot, but one wrong guess knocks you out.",
+    "vi": "Năm ô số đứng trên giá trước mặt bạn, quay về phía mọi người, trừ chính bạn. Bạn bè đọc được số của bạn trong nháy mắt, còn bạn phải tự suy luận ra. Hãy đặt câu hỏi, lật ô và ghi lại manh mối cho đến khi gọi được cả năm số theo thứ tự. Đoán đúng là thắng ngay, nhưng chỉ một lần đoán sai là bị loại."
+  },
+  "rulesUrl": "https://www.blueorangegames.com/webroot/img/games/rules/GOT_FIVE_RULES_USA.pdf"
+}
