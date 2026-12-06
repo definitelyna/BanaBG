@@ -1,0 +1,32 @@
+{
+  "name": "Red7",
+  "aliases": [
+    "Red 7"
+  ],
+  "types": [
+    "cards"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 5,
+    "max": 10
+  },
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "bestPlayers": [
+    3,
+    4
+  ],
+  "image": "/games/red7.jpg",
+  "video": {
+    "youtubeId": "cTr7-94UkhM",
+    "channel": "Off The Shelf Board Game Reviews",
+    "length": "8:36"
+  },
+  "description": {
+    "en": "Seven colours, seven numbers and seven different rules, but only one of them is in play at a time. On your turn you must end up winning under the current rule, either by playing a card or by changing the rule itself. If you can't lead, you're out of the round. It's a quick, sharp battle of wits where the winning condition keeps shifting under everyone's feet.",
+    "vi": "Bảy màu, bảy con số và bảy luật chơi khác nhau, nhưng mỗi lúc chỉ có một luật được áp dụng. Đến lượt mình, bạn phải đang dẫn đầu theo luật hiện hành, bằng cách đánh một lá bài hoặc đổi luật luôn. Không dẫn đầu được là bị loại khỏi ván. Đây là cuộc đấu trí nhanh và gắt, nơi điều kiện thắng liên tục thay đổi dưới chân mọi người."
+  }
+}

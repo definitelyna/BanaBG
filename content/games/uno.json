@@ -1,0 +1,37 @@
+{
+  "name": "UNO",
+  "aliases": [
+    "Uno",
+    "Uno classic"
+  ],
+  "types": [
+    "cards",
+    "party",
+    "family",
+    "classic"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 15,
+    "max": 30
+  },
+  "players": {
+    "min": 2,
+    "max": 10
+  },
+  "bestPlayers": [
+    4,
+    5,
+    6
+  ],
+  "image": "/games/uno.jpg",
+  "video": {
+    "youtubeId": "jWbpCIgTYhU",
+    "channel": "Tabletop Duo",
+    "length": "3:21"
+  },
+  "description": {
+    "en": "The world's favourite card-shedding game: match the top card by colour or number and race to empty your hand. Skips, Reverses and Draw Twos keep the table in chaos, and a well-timed Wild Draw Four can turn a friend into a rival. Down to your last card? Shout \"UNO!\" before anyone catches you, or you'll be drawing two more. Quick to learn, impossible to play quietly.",
+    "vi": "Trò chơi bài quen thuộc nhất thế giới: đánh lá cùng màu hoặc cùng số với lá trên cùng và đua nhau hết bài trước. Các lá Mất lượt, Đổi chiều và Rút hai khiến bàn chơi luôn hỗn loạn, còn một lá Đổi màu +4 đúng lúc có thể biến bạn thân thành đối thủ. Chỉ còn một lá? Hãy hô \"UNO!\" trước khi bị bắt quả tang, nếu không bạn sẽ phải rút thêm hai lá. Dễ học, và không thể chơi trong im lặng."
+  }
+}

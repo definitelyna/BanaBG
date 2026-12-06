@@ -1,0 +1,36 @@
+{
+  "name": "No Thanks!",
+  "aliases": [
+    "No Thanks",
+    "Nein Danke",
+    "Geschenkt"
+  ],
+  "types": [
+    "cards",
+    "party",
+    "family",
+    "pressYourLuck"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 15,
+    "max": 20
+  },
+  "players": {
+    "min": 3,
+    "max": 7
+  },
+  "bestPlayers": [
+    5
+  ],
+  "image": "/games/no-thanks-box-v2.jpg",
+  "video": {
+    "youtubeId": "EKRUfThhvPc",
+    "channel": "BoardGameTutorials",
+    "length": "4:56"
+  },
+  "description": {
+    "en": "Nobody wants these cards: every card you take counts against you. On your turn you can say \"No thanks!\" and pay a chip to pass the card along, or take it along with every chip piled on it. Runs of numbers only count their lowest card, so a bad card can suddenly become a good one. Run out of chips, though, and you'll have to take whatever comes your way.",
+    "vi": "Chẳng ai muốn những lá bài này: lá nào bạn nhận cũng bị tính điểm trừ. Đến lượt mình, bạn có thể nói \"Không, cảm ơn!\" và trả một thẻ để đẩy lá bài cho người kế tiếp, hoặc nhận lá bài cùng toàn bộ số thẻ đang chất trên đó. Một dãy số liên tiếp chỉ tính lá nhỏ nhất, nên lá bài xấu có thể bỗng hoá tốt. Nhưng hết thẻ rồi thì đến lá nào bạn cũng phải nhận."
+  }
+}

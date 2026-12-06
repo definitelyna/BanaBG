@@ -1,0 +1,51 @@
+{
+  "name": "Sea Salt & Paper",
+  "aliases": [
+    "Sea Salt and Paper"
+  ],
+  "types": [
+    "cards",
+    "family"
+  ],
+  "difficulty": "easy",
+  "playtime": {
+    "min": 30,
+    "max": 45
+  },
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "bestPlayers": [
+    2,
+    3
+  ],
+  "image": "/games/sea-salt-paper.jpg",
+  "video": {
+    "youtubeId": "hY8rEjBiZnU",
+    "channel": "Bombyx Éditions",
+    "length": "5:24"
+  },
+  "description": {
+    "en": "A seaside world folded entirely out of paper: origami boats, fish, crabs, shells and penguins. Draw cards, play matching pairs for special effects and collect sets to score points. When you think you're ahead, end the round, then either stop right away or dare everyone to beat you on one last turn. Bet wrong and you could lose almost everything you scored.",
+    "vi": "Một thế giới biển cả được gấp hoàn toàn bằng giấy: thuyền, cá, cua, vỏ sò và chim cánh cụt origami. Rút bài, đánh các cặp giống nhau để kích hoạt hiệu ứng và sưu tầm bộ để ghi điểm. Khi nghĩ mình đang dẫn, bạn có thể kết thúc ván: dừng ngay, hoặc thách mọi người vượt mặt mình trong lượt cuối. Đoán sai là có thể mất gần hết số điểm đã ghi."
+  },
+  "expansions": [
+    {
+      "name": "Sea Salt & Paper: Extra Salt",
+      "image": "/games/sea-salt-paper-extra-salt.jpg",
+      "note": {
+        "en": "Shuffle these new cards into the deck for five new effects and more ways to score.",
+        "vi": "Xáo các lá bài mới này vào bộ bài để có thêm năm hiệu ứng mới và nhiều cách ghi điểm hơn."
+      }
+    },
+    {
+      "name": "Sea Salt & Paper: Extra Pepper",
+      "image": "/games/sea-salt-paper-extra-pepper.jpg",
+      "note": {
+        "en": "Reveal an Event card each round that twists the rules or scoring. The round's winner keeps it as a bonus.",
+        "vi": "Mỗi ván lật một lá Sự kiện làm thay đổi luật hoặc cách tính điểm. Người thắng ván được giữ lá đó làm phần thưởng."
+      }
+    }
+  ]
+}

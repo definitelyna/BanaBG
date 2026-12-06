@@ -1,0 +1,34 @@
+{
+  "name": "Startups",
+  "aliases": [
+    "Start ups",
+    "Start-ups"
+  ],
+  "types": [
+    "cards",
+    "strategy"
+  ],
+  "difficulty": "medium",
+  "playtime": {
+    "min": 15,
+    "max": 20
+  },
+  "players": {
+    "min": 3,
+    "max": 7
+  },
+  "bestPlayers": [
+    4,
+    5
+  ],
+  "image": "/games/startups.jpg",
+  "video": {
+    "youtubeId": "Ne3ktIPWoX0",
+    "channel": "Oink Games",
+    "length": "11:55"
+  },
+  "description": {
+    "en": "Six young companies are about to change the world, and you're an investor racing to back the winners. Buy shares to become the largest shareholder of a company, because only the top investor gets paid when the game ends. But the biggest shareholder also loses the right to pick up cheap shares on the market, so leading too early can cost you. A small box full of bluffing, timing and sneaky money moves.",
+    "vi": "Sáu công ty khởi nghiệp sắp thay đổi thế giới, và bạn là nhà đầu tư đang chạy đua để chọn đúng ngựa. Hãy mua cổ phần để trở thành cổ đông lớn nhất của một công ty, vì cuối ván chỉ cổ đông lớn nhất mới được trả tiền. Nhưng cổ đông lớn nhất lại mất quyền nhặt cổ phần giá rẻ trên thị trường, nên dẫn đầu quá sớm có thể khiến bạn trả giá. Một hộp nhỏ đầy những pha tố, canh thời điểm và mánh khoé tiền bạc."
+  }
+}

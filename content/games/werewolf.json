@@ -1,6 +1,8 @@
 {
-  "name": "Werewolf (Ma Sói)",
+  "name": "Ultimate Werewolf (Ma Sói)",
   "aliases": [
+    "Ultimate Werewolf Deluxe Edition",
+    "Werewolf",
     "Werewolves",
     "Werewolves of Miller's Hollow",
     "Ma Soi",
@@ -18,7 +20,7 @@
     "max": 60
   },
   "players": {
-    "min": 6,
+    "min": 5,
     "max": null
   },
   "bestPlayers": [
@@ -27,14 +29,24 @@
     12
   ],
   "openTable": true,
-  "image": "/games/werewolf.jpg",
+  "image": "/games/ultimate-werewolf.jpg",
   "video": {
-    "youtubeId": "DgQflWjx7TA",
-    "channel": "Play-In Games",
-    "length": "6:37"
+    "youtubeId": "VDRSUgcKuf8",
+    "channel": "Game Boy Geek",
+    "length": "18:08"
   },
   "description": {
     "en": "A quiet village has a terrible secret: some of its people are werewolves in disguise. Every night the wolves wake and choose a victim, and every morning the survivors argue over who to blame. Villagers such as the Seer use their secret powers to find the truth, while the wolves lie with a straight face. Will the village root out every wolf before the wolves take over?",
     "vi": "Một ngôi làng yên bình ẩn chứa bí mật khủng khiếp: trong dân làng có ma sói trà trộn. Mỗi đêm, bầy sói thức dậy chọn nạn nhân, và mỗi sáng, những người sống sót tranh cãi xem ai là kẻ đáng ngờ. Các vai như Tiên tri dùng năng lực bí mật để tìm ra sự thật, còn ma sói thì nói dối không chớp mắt. Liệu dân làng có tìm ra hết ma sói trước khi bị chúng thâu tóm?"
-  }
+  },
+  "expansions": [
+    {
+      "name": "Ultimate Werewolf: Artifacts",
+      "image": "/games/werewolf-artifacts.jpg",
+      "note": {
+        "en": "Optional: the GM hands out mysterious artifacts with one-time powers, from shields to curses. Best once everyone knows the basic roles.",
+        "vi": "Tùy chọn: Quản trò phát các cổ vật bí ẩn có năng lực dùng một lần, từ khiên bảo vệ đến lời nguyền. Hợp nhất khi mọi người đã quen các vai cơ bản."
+      }
+    }
+  ]
 }
